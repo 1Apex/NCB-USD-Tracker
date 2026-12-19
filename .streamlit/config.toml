@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#00C805" # Bright accent green for buttons and highlights
+backgroundColor = "#0E1117" # Deep dark background
+secondaryBackgroundColor = "#1E222D" # Slightly lighter gray for sidebars/cards
+textColor = "#FAFAFA" # Crisp white text
+font = "sans serif"
